@@ -1,0 +1,5 @@
+baseline_methylation,probes,true_dmps,auc_beta,auc_m_value,median_abs_delta_beta_of_dmps
+low (<0.2),5409,543,0.914,0.953,0.05
+middle,1958,181,0.985,0.994,0.198
+high (>0.8),4633,476,0.951,0.976,0.075
+all probes,12000,1200,0.933,0.969,
